@@ -11,4 +11,4 @@
 * Solar analysis for an office building in Kooshkenar (2008)
 * Solar analysis for the Sadeghieh multi-use complex, Tehran (2009–2010)
 * Solar-climatic and impact studies for Qatar's Khalifa International Stadium, a 2022 FIFA World Cup venue (2014)
-* Public solar-climatic impact studies submitted to Montréal's Office de consultation publique (OCPM): [*The Sun and the City of Montréal*](https://site.ocpm.qc.ca/sites/default/files/pdf/P70/9a20a.pdf) (2013), [proposed downtown towers on St-Antoine West](http://ocpm.qc.ca/sites/ocpm.qc.ca/files/pdf/P72/8a4.pdf) (2014), and the [Ateliers Castelnau / Villeray–Saint-Michel–Parc complex](http://ocpm.qc.ca/sites/ocpm.qc.ca/files/pdf/P73/8a9.pdf) (2014)
+* Public solar-climatic impact studies submitted to Montréal's Office de consultation publique (OCPM): [*The Sun and the City of Montréal*](https://site.ocpm.qc.ca/sites/default/files/pdf/P70/9a20a.pdf) (2013), [proposed downtown towers on St-Antoine West](https://ocpm.qc.ca/sites/default/files/pdf/P72/8a4.pdf) (2014), and the [Ateliers Castelnau / Villeray–Saint-Michel–Parc complex](https://ocpm.qc.ca/sites/default/files/pdf/P73/8a9.pdf) (2014)
